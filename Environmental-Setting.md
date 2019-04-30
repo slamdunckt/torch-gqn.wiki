@@ -1,4 +1,4 @@
-# Install Python-3.6 in Ubuntu 16.04
+## Install Python-3.6 in Ubuntu 16.04
 
 - Add a third-party PPA for Python-3.6
 
@@ -39,3 +39,9 @@
     3            /usr/bin/python3.6   3         manual mode
   ```
 
+## Build a virtual environment of Python-3.6
+
+```console
+python3.6 -m venv .gqn
+. .gqn/bin/activate
+```
