@@ -46,8 +46,9 @@ python3.6 -m venv .gqn
 . .gqn/bin/activate
 ```
 
-## Install Pytorch
+## Install Pytorch & TensorFlow
 
 ```console
-pip3 install torch torchvision
+pip install torch torchvision
+pip install tensorflow==1.12.0
 ```
