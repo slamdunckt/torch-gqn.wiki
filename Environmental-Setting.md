@@ -45,3 +45,9 @@
 python3.6 -m venv .gqn
 . .gqn/bin/activate
 ```
+
+## Install Pytorch
+
+```console
+pip3 install torch torchvision
+```
