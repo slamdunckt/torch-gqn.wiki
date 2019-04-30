@@ -12,3 +12,30 @@
   sudo apt-get update
   sudo apt-get install python3.6
   ```
+
+- Trouble shooting (for some incompatible problems in Ubuntu-16.04)
+
+  - Register Python versions will be used
+
+  ```console
+  sudo rm /usr/bin/python
+  sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
+  sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.5 2
+  sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 3
+  ```
+
+  - Choose Python-2.7
+
+  ```console
+  sudo update-alternatives --config python
+  ```
+
+  ```console
+  Selection    Path                Priority   Status
+  ------------------------------------------------------------
+    0            /usr/bin/python2.7   1         auto mode
+  * 1            /usr/bin/python2.7   1         manual mode
+    2            /usr/bin/python3.5   2         manual mode
+    3            /usr/bin/python3.6   3         manual mode
+  ```
+
