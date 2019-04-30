@@ -24,14 +24,14 @@
   sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.6 3
   ```
 
-  - Choose Python-2.7
+  - Choose Python-2.7 after run `update-alternatives` command.
 
   ```console
   sudo update-alternatives --config python
   ```
 
   ```console
-  Selection    Path                Priority   Status
+    Selection    Path                Priority   Status
   ------------------------------------------------------------
     0            /usr/bin/python2.7   1         auto mode
   * 1            /usr/bin/python2.7   1         manual mode
