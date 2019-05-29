@@ -1,5 +1,3 @@
-## Install Python-3.6 in Ubuntu 16.04
-
 - Add a package list for CUDA
 
   ```console
