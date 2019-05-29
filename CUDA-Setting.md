@@ -12,3 +12,21 @@
   sudo sh -c 'echo "deb http://developer.download.nvidia.com/compute/machine-learning/repos/'$release'/x86_64 /" > /etc/apt/sources.list.d/nvidia-machine-learning.list'
   sudo apt update
   ```
+
+- Install CUDA
+  ```console
+  sudo apt-get install cuda-10-1
+  ```
+
+- Install CUDNN
+  ```console
+  sudo apt-get install libcudnn7-dev
+  ```
+
+- Reboot
+
+- Check version
+  ```console
+  cat /usr/local/cuda/version.txt
+  cat /usr/include/cudnn.h | grep -E "CUDNN_MAJOR|CUDNN_MINOR|CUDNN_PATCHLEVEL"
+  ```
