@@ -51,6 +51,11 @@ python3.6 -m venv .gqn
 ```console
 pip install torch torchvision
 pip install tensorflow-gpu
+```
+
+## Install further requirements
+
+```console
 pip install tensorboardX
 pip install tqdm
 ```
