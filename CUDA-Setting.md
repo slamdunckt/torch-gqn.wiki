@@ -13,7 +13,7 @@
 
 - Install CUDA
   ```console
-  sudo apt-get install cuda-10-1
+  sudo apt-get install cuda-10-0
   ```
 
 - Install CUDNN
