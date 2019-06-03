@@ -16,7 +16,7 @@
   pip install torch==1.0.1 -f https://download.pytorch.org/whl/cu100/stable # CUDA 10.0 build
   ```
 
-### TensorboardX Error
+### TensorboardX Error (depending on its version)
 
 ```console
 writer = SummaryWriter(log_dir=os.path.join(log_dir,'runs'))
