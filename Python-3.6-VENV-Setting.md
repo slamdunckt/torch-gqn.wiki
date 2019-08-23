@@ -42,6 +42,7 @@
 ## Build a virtual environment of Python-3.6
 
 ```console
+sudo apt-get install python3.6-venv
 python3.6 -m venv .gqn
 . .gqn/bin/activate
 ```
