@@ -50,8 +50,9 @@ python3.6 -m venv .gqn
 ## Install Pytorch & TensorFlow
 
 ```console
-pip install torch torchvision
-pip install tensorflow-gpu
+pip install torch==1.2.0  # or 1.1.0
+pip install torchvision==0.4.0  # or 0.3.0
+pip install tensorflow-gpu==1.12.0
 ```
 
 or
