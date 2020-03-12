@@ -1,0 +1,1 @@
+install pillow=6.2.1
