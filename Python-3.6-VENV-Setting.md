@@ -4,6 +4,7 @@
 
   ```console
   sudo add-apt-repository ppa:jonathonf/python-3.6
+  # or sudo add-apt-repository ppa:deadsnakes/ppa
   ```
 
 - Install Python-3.6
