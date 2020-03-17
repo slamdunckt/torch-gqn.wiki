@@ -1,5 +1,10 @@
 ## Install Requirements
 
+```console
+pip install tensorboardX
+pip install tqdm
+```
+
 - Downgrade PILLOW
 
   ```console
