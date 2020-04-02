@@ -20,10 +20,11 @@ pip install tensorboardX
 pip install tqdm
 ```
 
-- Downgrade PILLOW
+- Downgrade PILLOW and Numpy
 
 ```console
 pip install pillow==6.2.1
+pip install "numpy<1.17"
 ```
 
 - (optional) Install NCCL, setuptools
