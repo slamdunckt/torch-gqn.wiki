@@ -26,8 +26,9 @@ pip install tqdm
 pip install pillow==6.2.1
 ```
 
-- (optional) Install NCCL
+- (optional) Install NCCL, setuptools
 
 ```console
+pip install --upgrade setuptools
 sudo apt install libnccl-dev  #libnccl2
 ```
