@@ -25,3 +25,9 @@ pip install tqdm
 ```console
 pip install pillow==6.2.1
 ```
+
+- (optional) Install NCCL
+
+```console
+sudo apt install libnccl-dev  #libnccl2
+```
